@@ -1,7 +1,7 @@
 Welcome to the Python_ArduCam wiki!
 
 ---
-# Image processing learning DYI project
+# Image Processing Experiments with Arducam AR0234
 
 ---
 
